@@ -1,0 +1,9 @@
+DROP TABLE IF EXISTS `Admin`;
+
+CREATE TABLE Admin 
+(
+   id INT NOT NULL PRIMARY key  AUTO_INCREMENT,
+   nom VARCHAR(50) NOT NULL ,
+   mot_de_passe VARCHAR(255) NOT NULL,
+   email VARCHAR(100) NOT NULL
+);
